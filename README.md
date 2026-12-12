@@ -2,6 +2,8 @@
 
 An independent, interconnected Obsidian knowledge base for **ACCA Strategic Business Reporting (SBR-INT)** students.
 
+![ACCA SBR Knowledge Graph](image.png)
+
 ## What Is Included
 
 - `00 - START HERE/` — Central dashboard (`Home.md`) and FR-to-SBR study roadmap.
