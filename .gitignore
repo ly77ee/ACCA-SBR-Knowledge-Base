@@ -1,0 +1,14 @@
+# Obsidian private workspace & cache
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Internal project files
+_PROJECT_LOGS/
+99 - Archived Notes/
