@@ -1,4 +1,4 @@
-# ACCA Strategic Business Reporting — Knowledge Base
+# ACCA Strategic Business Reporting (2026-2027)
 
 An independent, interconnected Obsidian knowledge base for **ACCA Strategic Business Reporting (SBR-INT)** students.
 
